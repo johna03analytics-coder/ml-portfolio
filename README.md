@@ -33,4 +33,4 @@ This task involved building a Multilayer Perceptron (Neural Network) to classify
 - Python for Pandas, NumPy
 - Scikit-learn for Linear Regression, Decision Trees, MLP
 - Matplotlib / Seaborn for Visualisations
-*   **Graphviz** (Tree visualisation)
+- Graphviz Tree for visualisation
