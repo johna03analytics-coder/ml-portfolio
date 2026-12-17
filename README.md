@@ -3,12 +3,12 @@
 Within this repository are three machine learning projects completed as part of a university module. These projects cover regression, classification, and neural networks using the scikit-learn library.
 
 # Repository Structure 
-1 - asteroid_regression.ipynb - Predicting asteroid diameter (Regression)
-2 - stroke_classification.ipynb - Predicting stroke risk (Decision Tree)
-3 - fitness_mlp.ipynb - Predicting fitness for training (Multilayer Perceptron)
-4 - asteroid_data.parquet - compressed dataset (37mb) used for task 1 
-5 - stroke.csv - used for task 2 
-6 - fitness.csv - used for task 3
+* asteroid_regression.ipynb - Predicting asteroid diameter (Regression)
+* stroke_classification.ipynb - Predicting stroke risk (Decision Tree)
+* fitness_mlp.ipynb - Predicting fitness for training (Multilayer Perceptron)
+* asteroid_data.parquet - compressed dataset (37mb) used for task 1 
+* stroke.csv - used for task 2 
+* fitness.csv - used for task 3
 
 # Asteroid Diameter Prediction (Regression)
 The objective was to predict the diameter of asteroids using orbital and physical characteristics from NASA's JPL Small-Body Database.
